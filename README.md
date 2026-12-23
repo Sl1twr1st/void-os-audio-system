@@ -94,10 +94,6 @@ it, build your own player.
 
 - Album: https://voidstory.rimbamakna.com/
 - Novel: https://voidsaga.mataide.com/
-- The Black Ledger: https://rimbamakna.com/the-black-ledger/
-- Sigil OS: https://rimbamakna.com/sigil-os-menatap-akhir-semesta-dari-balik-kacamata-hitam/
-- X: https://x.com/alianakana
-- Instagram: https://www.instagram.com/alianakana/
 
 ```
 Participation is voluntary.
