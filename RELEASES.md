@@ -14,14 +14,15 @@ Mirrors the live site as of this date.
 - Download labels follow each module's title
 - Story text unchanged since Edition 03
 - New `vinyl-spinning.gif` artwork (60-frame, 500×500)
+- Novel title in the ABOUT panel corrected: "Menatap Akhir Era dari Balik Laptop Kantor" (was "Jaman")
 - `LICENSE.txt` (CC BY-NC-SA 4.0) for audio and story, `LICENSE-CODE.txt` (MIT) for the player code, and license/attribution notes inside the package
 - `README.txt` inside the package carries the track list, license, attribution and source links
 
-Asset: `VOID.OS-Offline-v4.zip` — 107,771,945 bytes (103 MB)
+Asset: `VOID.OS-Offline-v4.zip` — 107,771,941 bytes (103 MB)
 
 ```
-SHA-256  c27150f46d88e83732f61f649d265ad450e9703c83dc7c7ef99e1b08614c040d
-MD5      a216a8eba60cbf47b8e32fd1f2faed60
+SHA-256  6f7f49f0fe054017a94b381892659519d5ce339778ccb50d26a5eaa6d3ce9ee2
+MD5      1570210d701ff8982ebceda899480f01
 ```
 
 Audio in this package may be revised in a later edition.

@@ -2,10 +2,21 @@
 
 > This is a soundtrack album you can also read.
 
+## What is VOID.OS?
+
+Somewhere inside an ordinary office, the universe is coming to an end.
+Unfortunately, everyone still has to come to work.
+
 **VOID.OS** is the audio arm of *Void Saga*: fourteen audio modules
 (`AUDIO_00`–`AUDIO_13`) — thirteen recordings, since `AUDIO_00` and `AUDIO_01`
 share one — that also work as a reading machine. Music, timing and story share
-one screen.
+one screen: two interconnected novels (68 narrative entries), synchronized
+lyrics, reactive visuals, and a collection of documents concerning events that
+may or may not have occurred.
+
+There are machines learning how to pray. Ancient entities operating through
+modern infrastructure. Contracts nobody remembers signing. People trying to
+survive another working day.
 
 Live: **https://voidstory.rimbamakna.com/**
 
@@ -27,7 +38,7 @@ checksums for every edition: [RELEASES.md](RELEASES.md).
 SHA-256 for Edition 04:
 
 ```
-c27150f46d88e83732f61f649d265ad450e9703c83dc7c7ef99e1b08614c040d  VOID.OS-Offline-v4.zip
+6f7f49f0fe054017a94b381892659519d5ce339778ccb50d26a5eaa6d3ce9ee2  VOID.OS-Offline-v4.zip
 ```
 
 The archive lives in Releases, not in git history — this repository only holds
@@ -54,6 +65,18 @@ the reading material around it.
 
 Not inside: stems, project files, the AI fork, the server gallery, working
 notes, credentials.
+
+## Known issues
+
+- Some events may appear to repeat themselves.
+- Familiar people may return under different circumstances.
+- The system may request an upgrade.
+- Certain decisions cannot be reversed.
+- Doing nothing may produce consequences.
+- Some songs may become unnecessarily catchy.
+- The ending contains an additional ending.
+
+These behaviours are intentional.
 
 ## License
 
