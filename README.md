@@ -38,11 +38,12 @@ checksums for every edition: [RELEASES.md](RELEASES.md).
 SHA-256 for Edition 04:
 
 ```
-6f7f49f0fe054017a94b381892659519d5ce339778ccb50d26a5eaa6d3ce9ee2  VOID.OS-Offline-v4.zip
+6df8f059a84c9af16195beb9f275a3e019e85863b7275de0f9aa12e93844f13c  VOID.OS-Offline-v4.zip
 ```
 
-The archive lives in Releases, not in git history — this repository only holds
-the reading material around it.
+The archive lives in Releases, not in git history — 103 MB per edition is not
+worth carrying in every clone. This repository only holds the reading material
+around it; `git clone` gives you this page, the licence and the checksum.
 
 ## Run it
 

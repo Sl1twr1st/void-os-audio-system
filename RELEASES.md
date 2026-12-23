@@ -17,13 +17,14 @@ Mirrors the live site as of this date.
 - Novel title in the ABOUT panel corrected: "Menatap Akhir Era dari Balik Laptop Kantor" (was "Jaman")
 - `LICENSE.txt` (CC BY-NC-SA 4.0) for audio and story, `LICENSE-CODE.txt` (MIT) for the player code, and license/attribution notes inside the package
 - `README.txt` inside the package carries the track list, license, attribution and source links
+- Reader: bottom navigation no longer clipped on desktop viewports (reader body padding removed; it stacked 24 px padding on top of a 100dvh terminal)
 - Announced by Alianakana on X: https://x.com/alianakana/status/2135693211364655525
 
-Asset: `VOID.OS-Offline-v4.zip` — 107,771,941 bytes (103 MB)
+Asset: `VOID.OS-Offline-v4.zip` — 107,771,947 bytes (103 MB)
 
 ```
-SHA-256  6f7f49f0fe054017a94b381892659519d5ce339778ccb50d26a5eaa6d3ce9ee2
-MD5      1570210d701ff8982ebceda899480f01
+SHA-256  6df8f059a84c9af16195beb9f275a3e019e85863b7275de0f9aa12e93844f13c
+MD5      124a869733883714476905d94474ed20
 ```
 
 Audio in this package may be revised in a later edition.
