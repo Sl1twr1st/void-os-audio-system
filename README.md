@@ -7,7 +7,7 @@
 Somewhere inside an ordinary office, the universe is coming to an end.
 Unfortunately, everyone still has to come to work.
 
-**VOID.OS** is the audio arm of *Void Saga*: fourteen audio modules
+**VOID.OS** is the audio arm of *Voidstory Protocol*: fourteen audio modules
 (`AUDIO_00`–`AUDIO_13`) — thirteen recordings, since `AUDIO_00` and `AUDIO_01`
 share one — that also work as a reading machine. Music, timing and story share
 one screen: two interconnected novels (68 narrative entries), synchronized
