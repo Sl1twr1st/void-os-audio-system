@@ -18,7 +18,7 @@ folder you can carry, open with Chrome, and run with no internet and no server.
 
 | Edition | Date | Archive |
 |---|---|---|
-| Offline Edition 04 | 23 Dec 2026 | `VOID.OS-Offline-v4.zip` (104 MB) |
+| Offline Edition 04 | 23 Dec 2026 | `VOID.OS-Offline-v4.zip` (103 MB) |
 
 Releases here are **editions, not finals**: audio and visual detail can be
 revised in a later edition. Each edition stays available as it was. Notes and
@@ -27,7 +27,7 @@ checksums for every edition: [RELEASES.md](RELEASES.md).
 SHA-256 for Edition 04:
 
 ```
-de7b98439150886900de6d5e31ed1b054e0d39166dcc8f81fa4b0dea629a5bc1  VOID.OS-Offline-v4.zip
+c27150f46d88e83732f61f649d265ad450e9703c83dc7c7ef99e1b08614c040d  VOID.OS-Offline-v4.zip
 ```
 
 The archive lives in Releases, not in git history — this repository only holds
@@ -50,6 +50,7 @@ the reading material around it.
 - `system/` — player, stylesheet, assets
 - `README.txt` — the short version of this page, inside the folder, with the track list
 - `LICENSE.txt` — the full CC BY-NC-SA 4.0 text, inside the folder
+- `LICENSE-CODE.txt` — MIT license for the player code, inside the folder
 
 Not inside: stems, project files, the AI fork, the server gallery, working
 notes, credentials.
@@ -63,7 +64,8 @@ share-alike, with credit.
 Attribution: **Alianakana**.
 
 The player code (`BOOT.html` scripting, `system/player.js`, `system/style.css`)
-is not covered by the CC license; it is included as-is so the package runs.
+is licensed under the **[MIT License](LICENSE-CODE)** — take it apart, fork
+it, build your own player.
 
 ## Links
 
